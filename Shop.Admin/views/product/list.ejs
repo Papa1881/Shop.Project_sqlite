@@ -1,0 +1,6 @@
+<h2>Products</h2>
+<ul>
+  <% items.forEach(function(p){ %>
+    <li><a href="/<%= process.env.ADMIN_PATH %>/<%= p.id %>"><%= p.title %></a> — <%= p.price %></li>
+  <% }) %>
+</ul>

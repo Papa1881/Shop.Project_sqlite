@@ -1,0 +1,18 @@
+# node / build
+node_modules/
+dist/
+Shop.Client/node_modules/
+Shop.Client/dist/
+.npm/
+
+# env
+.env
+
+# sqlite data
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# OS
+.DS_Store

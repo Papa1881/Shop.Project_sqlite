@@ -1,0 +1,29 @@
+{
+  "name": "shop.project_sqlite",
+  "private": true,
+  "scripts": {
+    "dev": "nodemon",
+    "build": "tsc && cd Shop.Client && npm install && npm run build",
+    "start": "node -r dotenv/config dist/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "better-sqlite3": "^11.5.0",
+    "dotenv": "^16.4.5",
+    "ejs": "^3.1.10",
+    "express": "^4.19.2",
+    "express-ejs-layouts": "^2.5.1",
+    "express-validator": "^7.2.1",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/express": "^4.17.21",
+    "@types/express-ejs-layouts": "^2.5.3",
+    "@types/node": "^20.12.12",
+    "@types/uuid": "^10.0.0",
+    "nodemon": "^3.1.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.4"
+  }
+}

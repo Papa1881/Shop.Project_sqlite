@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shop.Admin</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; margin:0; }
+    header, main { max-width: 1000px; margin: 0 auto; padding: 16px; }
+    header { display:flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee; }
+    .header-controls a { margin-left: 12px; }
+    .grid { display:grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .card { border: 1px solid #eee; border-radius: 8px; padding: 12px; }
+    label { display:block; margin: 8px 0 4px; }
+    input[type="text"], textarea, input[type="number"], select { width:100%; padding:8px; }
+    .muted { color:#666; }
+  </style>
+</head>
+<body>
+  <header>
+    <div><b>Shop.Admin</b></div>
+    <div class="header-controls">
+      <a href="/<%= process.env.ADMIN_PATH %>/new-product">ADD PRODUCT</a>
+      <a href="/<%= process.env.ADMIN_PATH %>">HOME</a>
+    </div>
+  </header>
+  <main>
+    <%- body %>
+  </main>
+</body>
+</html>
